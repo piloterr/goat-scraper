@@ -17,10 +17,10 @@ Use it for price monitoring, assortment tracking, competitor analysis, product r
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [GOAT Prices API](#goat-prices-api) | `/v2/goat/prices` | 1 | Read GOAT size prices for US, France, or the UK. |
-| [GOAT Product API](#goat-product-api) | `/v2/goat/product` | 1 | Read a GOAT product. |
-| [GOAT Search API](#goat-search-api) | `/v2/goat/search` | 1 | Search GOAT products. |
-| [GOAT Trends API](#goat-trends-api) | `/v2/goat/trends` | 1 | List trending GOAT products. |
+| [GOAT Prices API](#goat-prices-api) | `/v2/goat/prices` | 100 | Read GOAT size prices for US, France, or the UK. |
+| [GOAT Product API](#goat-product-api) | `/v2/goat/product` | 100 | Read a GOAT product. |
+| [GOAT Search API](#goat-search-api) | `/v2/goat/search` | 100 | Search GOAT products. |
+| [GOAT Trends API](#goat-trends-api) | `/v2/goat/trends` | 100 | List trending GOAT products. |
 
 ## Table of contents
 
@@ -55,7 +55,7 @@ pip install requests        # Python
 
 Read GOAT size prices for US, France, or the UK.
 
-`GET | POST https://api.piloterr.com/v2/goat/prices` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/goat/prices` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -170,7 +170,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Read a GOAT product.
 
-`GET | POST https://api.piloterr.com/v2/goat/product` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/goat/product` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -277,7 +277,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Search GOAT products.
 
-`GET | POST https://api.piloterr.com/v2/goat/search` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/goat/search` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -402,7 +402,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 List trending GOAT products.
 
-`GET | POST https://api.piloterr.com/v2/goat/trends` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/goat/trends` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -569,7 +569,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/goat/prices` **1**, `/v2/goat/product` **1**, `/v2/goat/search` **1**, `/v2/goat/trends` **1**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/goat/prices` **100**, `/v2/goat/product` **100**, `/v2/goat/search` **100**, `/v2/goat/trends` **100**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the GOAT API return?
 

@@ -9,18 +9,18 @@
 The **Piloterr GOAT Scraper API** lets you extract public data from GOAT as **clean, structured JSON** — no proxies, headless browsers or HTML parsing to maintain. Endpoints available in production:
 
 - **GOAT Prices API** — Read GOAT size prices for US, France, or the UK.
-- **GOAT Product API** — Read a GOAT product.
-- **GOAT Search API** — Search GOAT products.
-- **GOAT Trends API** — List trending GOAT products.
+- **GOAT Product API** — GOAT product API: read a GOAT sneaker or apparel page by slug or URL, with name, brand, SKU, price, last sold price and sizes.
+- **GOAT Search API** — GOAT search API: search GOAT by keyword and get the matching product suggestions from the GOAT search.
+- **GOAT Trends API** — GOAT trends API: list trending GOAT products, 24 per page, sorted by popular, relevance, recent or release date.
 
 Use it for price monitoring, assortment tracking, competitor analysis, product research or catalog enrichment.
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
 | [GOAT Prices API](#goat-prices-api) | `/v2/goat/prices` | 100 | Read GOAT size prices for US, France, or the UK. |
-| [GOAT Product API](#goat-product-api) | `/v2/goat/product` | 100 | Read a GOAT product. |
-| [GOAT Search API](#goat-search-api) | `/v2/goat/search` | 100 | Search GOAT products. |
-| [GOAT Trends API](#goat-trends-api) | `/v2/goat/trends` | 100 | List trending GOAT products. |
+| [GOAT Product API](#goat-product-api) | `/v2/goat/product` | 100 | GOAT product API |
+| [GOAT Search API](#goat-search-api) | `/v2/goat/search` | 100 | GOAT search API |
+| [GOAT Trends API](#goat-trends-api) | `/v2/goat/trends` | 100 | GOAT trends API |
 
 ## Table of contents
 
@@ -168,7 +168,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 ## GOAT Product API
 
-Read a GOAT product.
+GOAT product API: read a GOAT sneaker or apparel page by slug or URL, with name, brand, SKU, price, last sold price and sizes.
 
 `GET | POST https://api.piloterr.com/v2/goat/product` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
@@ -275,7 +275,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 ## GOAT Search API
 
-Search GOAT products.
+GOAT search API: search GOAT by keyword and get the matching product suggestions from the GOAT search.
 
 `GET | POST https://api.piloterr.com/v2/goat/search` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
@@ -400,7 +400,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 ## GOAT Trends API
 
-List trending GOAT products.
+GOAT trends API: list trending GOAT products, 24 per page, sorted by popular, relevance, recent or release date.
 
 `GET | POST https://api.piloterr.com/v2/goat/trends` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
